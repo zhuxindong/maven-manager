@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Maven Manager</title>
+</head>
+<body>
+<div id="app">
+    <div class="container">
+        <header>
+            <div class="title">
+                <h2>Maven Manager</h2>
+            </div>
+            <div class="actions">
+                <button id="add-config-btn">+ 添加配置</button>
+            </div>
+        </header>
+        <main>
+            <div id="config-list">
+                <!-- Config items will be dynamically inserted here -->
+            </div>
+        </main>
+    </div>
+</div>
+<!-- Modal for displaying full file content -->
+<div id="file-content-modal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <textarea id="file-content-textarea"></textarea>
+        <button id="save-content-btn">保存</button>
+    </div>
+</div>
+<script src="/src/main.js" type="module"></script>
+</body>
+</html>
