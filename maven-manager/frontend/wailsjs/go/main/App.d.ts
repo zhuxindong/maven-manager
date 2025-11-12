@@ -12,6 +12,8 @@ export function GetConfigFileContentAsString(arg1:string):Promise<string>;
 
 export function GetConfigs():Promise<Array<main.Config>>;
 
+export function LoadDefaultConfig():Promise<string>;
+
 export function OpenFile():Promise<string>;
 
 export function SaveConfigFileContent(arg1:string,arg2:string):Promise<void>;

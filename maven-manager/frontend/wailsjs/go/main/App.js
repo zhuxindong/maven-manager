@@ -22,6 +22,10 @@ export function GetConfigs() {
   return window['go']['main']['App']['GetConfigs']();
 }
 
+export function LoadDefaultConfig() {
+  return window['go']['main']['App']['LoadDefaultConfig']();
+}
+
 export function OpenFile() {
   return window['go']['main']['App']['OpenFile']();
 }

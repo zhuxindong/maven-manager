@@ -1,8 +1,9 @@
 import './style.css';
-import { GetConfigs, AddConfig, DeleteConfig, GetConfigContent, GetConfigFileContentAsString, SaveConfigFileContent, ValidateConfig, OpenFile } from '../wailsjs/go/main/App';
+import { GetConfigs, AddConfig, DeleteConfig, GetConfigContent, GetConfigFileContentAsString, SaveConfigFileContent, ValidateConfig, OpenFile, LoadDefaultConfig } from '../wailsjs/go/main/App';
 
 // DOM Elements
 const addConfigBtn = document.getElementById('add-config-btn');
+const loadDefaultConfigBtn = document.getElementById('load-default-config-btn');
 const configList = document.getElementById('config-list');
 const configDetails = document.getElementById('config-details');
 const modal = document.getElementById('file-content-modal');
@@ -21,6 +22,15 @@ addConfigBtn.addEventListener('click', () => {
         }
     }).catch(err => {
         console.error("Error selecting file:", err);
+    });
+});
+
+loadDefaultConfigBtn.addEventListener('click', () => {
+    LoadDefaultConfig().then(path => {
+        alert(`成功加载默认配置: ${path}`);
+        refreshConfigList(true);
+    }).catch(err => {
+        alert(`加载默认配置失败: ${err}`);
     });
 });
 

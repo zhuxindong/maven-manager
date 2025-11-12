@@ -28,8 +28,7 @@ header h2 {
     font-size: 1.8rem;
 }
 
-#add-config-btn {
-    background-color: #1890ff;
+#add-config-btn, #load-default-config-btn {
     color: white;
     border: none;
     padding: 0.7rem 1.5rem;
@@ -37,10 +36,26 @@ header h2 {
     cursor: pointer;
     font-size: 1rem;
     font-weight: bold;
+    margin-left: 1rem; /* Add some space between buttons */
 }
+
+#add-config-btn {
+    background-color: #1890ff;
+}
+
+#load-default-config-btn {
+    background-color: #ffffff;
+    color: #1890ff;
+    border: 1px solid #1890ff;
+}
+
 
 #add-config-btn:hover {
     background-color: #40a9ff;
+}
+
+#load-default-config-btn:hover {
+    background-color: #f0f8ff; /* A light blue on hover */
 }
 
 main {
